@@ -16,10 +16,10 @@ Some of my work includes:
 
 * 🌍 Contributing to the **machine-learning team of an interdisciplinary climate research project** constructing a harmonised global database of building-material stocks. I think outside of my PhD this is the most interesting project that I'm working on.
 * 📈 Building a Python framework to estimate **risk-neutral and real-world probability distributions from SPX options**, using implied-volatility inversion, spline methods, numerical differentiation, and statistical validation. This project was part of an online course in computational finance that I took. I learned a lot while making this project, but it's not really at the level of original research. The first round of this project (the version I submitted for the class) I did myself, but I have since gone over it with the help of Claude to clean it up.
-* 🔢 Research across **geometry, geometric analysis, differential equations, asymptotic analysis, and analytic number theory**.
+* 📝 Research across **geometry, geometric analysis, differential equations, asymptotic analysis, and analytic number theory**.
   * My current PhD thesis is in geometric analysis and nonlinear partial differential equations. In particular I study the evolution of Riemannian metrics on surfaces under curvature-defined geometric flows. This work generalizes some results on classical Ricci flow.
   * My master's thesis was in analytic number theory. In particular I established asymptotic formulas for generalized arithmetic functions over simple arithmetic progressions. Extended classical results using Dirichlet convolutions, combinatorial analysis, recursive techniques and integral approximations, determining asymptotic leading-order growth rates and error bounds.
-  * 📝 Published undergraduate research in *The American Mathematical Monthly*. This was on a topic related to my master's thesis.
+  * As an undergraduate I worked on a research project that was published in *The American Mathematical Monthly*. This was on a topic related to my master's thesis.
 
 Outside research, you'll usually find me reading, playing poker or chess, running or lifting, learning Chinese, or experimenting with mathematical and computational side projects.
 In particular, I have a hobby project where I am trying to run at least 1km in every suburb in Melbourne. I'm happy to talk about this project, but the public-facing part is currently not that interesting.
